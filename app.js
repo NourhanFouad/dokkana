@@ -556,6 +556,7 @@
   }
 
   function placeOrder() {
+    if ($('#ad-name')) readAddr('ad');
     const a = db.address;
     const errs = [];
     if (!a.name.trim()) errs.push('الاسم');
