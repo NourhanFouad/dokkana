@@ -29,9 +29,10 @@ Built as a self-contained static site: plain HTML, CSS and JavaScript, no build 
 
 ```
 index.html   markup shell
-app.css      all styles
+app.css      design system and screens
 data.js      categories, 68 products, promos, fees
-app.js       state, views, router, generated product art
+app.js       state, views, router
+photos.jpg   product photography sprite (8 × 9 tiles of 480 px)
 ```
 
 ## Notes and limits
@@ -39,7 +40,7 @@ app.js       state, views, router, generated product art
 - Demo data only: prices, stock and orders are illustrative, not a real shop.
 - No backend: orders and stock live in the browser that placed them, so the admin screen sees the orders made on the same device. A production version needs a server, accounts and payments.
 - Payment is cash on delivery; wallet and card are marked "coming soon" rather than faked.
-- Product imagery is generated inline as SVG illustrations (per-product shape and palette), not photographs.
+- Product photography is AI-generated studio imagery (one image per product, packed into `photos.jpg` as an 8×9 sprite), not scraped from any shop.
 - Typeface: IBM Plex Sans Arabic (SIL Open Font License), loaded from Google Fonts with a system fallback.
 
 ## Licence
